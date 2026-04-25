@@ -1,0 +1,42 @@
+body {
+  font-family: Arial, sans-serif;
+  background:linear-gradient(to right, #04cae0, #26b809);
+}
+
+.container {
+  width: 400px;
+  margin: 50px auto;
+  background: rgb(18, 187, 212);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
